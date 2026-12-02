@@ -6,8 +6,8 @@
   "scope": "Unique commits reachable from the selected branch, authored by configured identities; merge commits included",
   "timezone": "UTC",
   "periodDays": 365,
-  "windowStart": "2025-12-01",
-  "windowEnd": "2026-11-30",
+  "windowStart": "2025-12-03",
+  "windowEnd": "2026-12-02",
   "projects": [
     {
       "name": "Linoryx",
@@ -240,14 +240,6 @@
         }
       ],
       "daily": [
-        {
-          "date": "2025-12-01",
-          "commits": 0
-        },
-        {
-          "date": "2025-12-02",
-          "commits": 0
-        },
         {
           "date": "2025-12-03",
           "commits": 0
@@ -1699,6 +1691,14 @@
         {
           "date": "2026-11-30",
           "commits": 0
+        },
+        {
+          "date": "2026-12-01",
+          "commits": 0
+        },
+        {
+          "date": "2026-12-02",
+          "commits": 0
         }
       ],
       "statistics": {
@@ -1803,14 +1803,6 @@
         }
       ],
       "daily": [
-        {
-          "date": "2025-12-01",
-          "commits": 0
-        },
-        {
-          "date": "2025-12-02",
-          "commits": 0
-        },
         {
           "date": "2025-12-03",
           "commits": 0
@@ -3261,6 +3253,14 @@
         },
         {
           "date": "2026-11-30",
+          "commits": 0
+        },
+        {
+          "date": "2026-12-01",
+          "commits": 0
+        },
+        {
+          "date": "2026-12-02",
           "commits": 0
         }
       ],
